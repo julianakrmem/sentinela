@@ -98,7 +98,7 @@ npm install && npm run simulate     # 24 leitos sintéticos enviando a 1 Hz
 | Painel de enfermagem | http://localhost:3000 |
 | Métricas Prometheus | http://localhost:3000/metrics |
 | Prometheus | http://localhost:9090 |
-| Grafana (dashboard "Sentinela — Operação" provisionado) | http://localhost:3001 — `admin` / `admin` |
+| Grafana (dashboard "Sentinela — Operação" provisionado) | http://localhost:3001 — acesse o Grafana local com as credenciais definidas no seu ambiente |
 
 ### Opção 2 — Local
 
@@ -283,3 +283,10 @@ acute-illness severity in the NHS.* Updated report of a working party. London: R
 ## Licença
 
 MIT — ver [LICENSE](LICENSE).
+
+## Autora
+Juliana Carmem Costa — estudante de Medicina (FAG) e Terapia Ocupacional (UniFatecie), ex-programadora.
+GitHub: https://github.com/julianakrmem
+
+
+
